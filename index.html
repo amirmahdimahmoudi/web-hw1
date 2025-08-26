@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>محاسبه خودکار فرمول</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>ماشین حساب ساده</h1>
+
+    <section>
+      <h2>محاسبه هزینه کل</h2>
+      <input id="price" placeholder="قیمت واحد" />
+      <input id="quantity" placeholder="تعداد" />
+      <input id="off" placeholder="تخفیف" />
+      <formula evaluator="price * quantity - off"></formula>
+    </section>
+
+    <section>
+      <h2>محاسبه مالیات</h2>
+      <input id="base" placeholder="مبلغ پایه" />
+      <input id="tax" placeholder="درصد مالیات" />
+      <formula evaluator="(base * tax) / 100"></formula>
+    </section>
+
+    <section>
+      <h2>میانگین نمرات</h2>
+      <input id="a" placeholder="تمرین" />
+      <input id="b" placeholder="پروژه" />
+      <input id="c" placeholder="امتحان" />
+      <formula evaluator="(a + b + c) / 3"></formula>
+    </section>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
